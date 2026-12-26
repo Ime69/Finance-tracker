@@ -1,0 +1,6 @@
+{
+  "name": "Ledgerline",
+  "description": "Personal finance and KPI dashboard connected to Google Sheets that visualizes monthly revenue and expenses and logs new transactions directly back to the spreadsheet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
